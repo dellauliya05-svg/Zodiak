@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zodiac Finder - Galaxy Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- VIDEO BACKGROUND (sesuai folder background) -->
+    <video autoplay muted loop id="bgVideo">
+        <source src="background/galaxy.mp4" type="video/mp4">
+    </video>
+
+    <!-- AUDIO (sesuai folder audio) -->
+    <audio id="bgMusic" loop>
+        <source src="audio/galaxy.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container">
+        <h1>Cek Zodiak Kamu</h1>
+        <p>Masukkan tanggal lahirmu untuk melihat sifat dan zodiakmu.</p>
+        
+        <div class="input-group">
+            <input type="number" id="day" placeholder="Tanggal (1-31)" min="1" max="31">
+            <input type="number" id="month" placeholder="Bulan (1-12)" min="1" max="12">
+        </div>
+
+        <button onclick="checkZodiac()">Cek Sekarang</button>
+
+        <div id="result" class="result-box">
+            <h2 id="zodiacName"></h2>
+            <p id="zodiacTraits"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
